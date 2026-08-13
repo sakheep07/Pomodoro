@@ -5,6 +5,27 @@ var isRunning=false;
 var clockDisplay=document.getElementById("clockDisplay");
 var startBtn=document.getElementById("startBtn");
 var statusText=document.getElementById("statusText");
+var subjectInput=document.getElementById("subjectInput");
+var quoteText=document.getElementById("quoteText");
+var quotes = [
+    "You've got this today.",
+    "Small steps, big results.",
+    "Stay focused, stay calm.",
+    "One topic at a time.",
+    "Future you will thank you."
+  ];
+function updateQuote()
+{
+    var subject=subjectInput.value;
+    if(subject==="")
+    {
+        quoteText.textContent="";
+        return;
+    }
+    var randomIndex=Math.floor(Math.random()*quotes.length);
+    var randomQuote=quotes[randomIndex];
+    quoteText.textContent="Studying "+subject+"--"+randomQuote;
+}
 function formatTime(seconds)
 {
     var mins=Math.floor(seconds/60);
@@ -17,7 +38,7 @@ function formatTime(seconds)
     {
         mins="0"+mins;
     }
-    return mins+":"+secs;
+    return String(mins).padStart(2,"0")+":"+String(secs).padStart(2,"0");
 }
 function updateDisplay()
 {
