@@ -8,8 +8,9 @@
 </head>
 <body>
     <div class="card">
+        <input type="text" id="subjectInput" class="subject-input" placeholder="What are you studying?" oninput="updateQuote()">
+        <div class="quote" id="quoteText"></div>
         <div class="clock" id="clockDisplay">25:00</div>
-    
     <div class="presets">
         <button class="preset-btn" onclick="setMinutes(15)">15m</button>
         <button class="preset-btn" onclick="setMinutes(30)">30m</button>
