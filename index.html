@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="card">
+        <div class="clock" id="clockDisplay">25:00</div>
+    
+    <div class="presets">
+        <button class="preset-btn" onclick="setMinutes(15)">15m</button>
+        <button class="preset-btn" onclick="setMinutes(30)">30m</button>
+        <button class="preset-btn" onclick="setMinutes(45)">45m</button>
+        <button class="preset-btn" onclick="setMinutes(60)">60m</button>
+    </div>
+    <div class="controls">
+        <button class="main-btn" id="startBtn" onclick="toggleTimer()">Start</button>
+        <button class="main-btn" id="resetBtn" onclick="resetTimer()">Reset</button>
+    </div>
+    <div class="status" id="statusText"></div>
+    </div>
+    <script src="index.js"></script>
+</body>
+</html>
